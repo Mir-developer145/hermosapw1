@@ -1,0 +1,63 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Bricolage Grotesque", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+
+  /* Hermosa Pressure Washing brand palette extracted from logo */
+  --color-paper: #f5f7fb;
+  --color-stone-soft: #eaeef5;
+  --color-input-bg: #f1f4f9;
+  --color-mist: #e1f2fe;
+  --color-mist-strong: #58bdfc;
+
+  /* Royal Indigo & Electric Hydro Blue from logo */
+  --color-brand-50: #eef4ff;
+  --color-brand-100: #d9e7ff;
+  --color-brand-500: #2ca8f6;
+  --color-brand-600: #1e56d9;
+  --color-brand-700: #173ca3;
+  --color-brand-800: #122c7c;
+  --color-brand-900: #0d1d57;
+
+  /* Deep Midnight Navy structural surfaces from logo outline */
+  --color-abyss-950: #060d26;
+  --color-abyss-900: #0a1438;
+  --color-abyss-800: #122052;
+  --color-ink: #0d1736;
+  --color-ink-muted: #4b5873;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+    color: var(--color-ink);
+    background-color: var(--color-paper);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *, *::before, *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.text-balance {
+  text-wrap: balance;
+}

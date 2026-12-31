@@ -1,0 +1,6 @@
+{
+  "name": "Hermosa Pressure Washing LLC",
+  "description": "Licensed, insured, owner-operated residential and commercial pressure washing serving Lee County, Florida. Driveways, patios, decks, sidewalks, roofs, gutters, storefronts, and windows.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
